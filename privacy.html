@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<!--
+  COPIA PUBBLICATA. Non modificare questo file direttamente.
+  L'originale vive accanto al codice che ne rende vero il contenuto:
+  Michele961/PlanScanner -> docs/privacy.html
+  Modifica li', poi ricopia qui: due copie che divergono significano
+  una policy pubblica che non descrive piu' l'app.
+-->
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Informativa sulla privacy — PlanScanner</title>
+<style>
+  :root {
+    color-scheme: light dark;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    color: #1a1a1a;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    font-size: 17px;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 24px 20px 60px;
+  }
+  h1 {
+    font-size: 1.5em;
+    margin-bottom: 0.2em;
+  }
+  h2 {
+    font-size: 1.15em;
+    margin-top: 2em;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.3em;
+  }
+  .updated {
+    color: #555;
+    font-size: 0.95em;
+    margin-bottom: 1.5em;
+  }
+  .box {
+    background: #f3f7f3;
+    border: 1px solid #cfe3cf;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin: 1.2em 0;
+  }
+  a { color: #1a5c2a; }
+  code {
+    background: #f0f0f0;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 0.92em;
+  }
+  ul { padding-left: 1.3em; }
+  li { margin-bottom: 0.4em; }
+  .lang-switch {
+    font-size: 0.95em;
+    margin-bottom: 1.5em;
+  }
+  footer {
+    margin-top: 3em;
+    font-size: 0.85em;
+    color: #777;
+  }
+  @media (prefers-color-scheme: dark) {
+    html, body { background: #121212; color: #e8e8e8; }
+    h2 { border-bottom-color: #333; }
+    .updated { color: #aaa; }
+    .box { background: #14251a; border-color: #2a4a2f; }
+    a { color: #6fce85; }
+    code { background: #262626; color: #e8e8e8; }
+    footer { color: #999; }
+  }
+</style>
+</head>
+<body>
+
+<p class="lang-switch"><a href="privacy-en.html">English version</a> · <a href="index.html">Indice</a></p>
+
+<h1>Informativa sulla privacy di PlanScanner</h1>
+<p class="updated">Ultimo aggiornamento: 1 settembre 2026</p>
+
+<div class="box">
+<strong>In sintesi:</strong> PlanScanner non raccoglie, non trasmette e non condivide alcun dato personale. Tutto quello che l'app fa resta esclusivamente sul tuo dispositivo.
+</div>
+
+<h2>Titolare del trattamento</h2>
+<p>
+Titolare e sviluppatore dell'applicazione PlanScanner (identificativo pacchetto
+<code>com.planscanner.app</code>) è Michele Esposito. Per qualsiasi domanda su
+questa informativa o sull'app puoi scrivere a
+<a href="mailto:espositomichele961@gmail.com">espositomichele961@gmail.com</a>.
+</p>
+
+<h2>Che cos'è PlanScanner</h2>
+<p>
+PlanScanner è un'app Android che permette di rilevare le planimetrie degli
+ambienti usando la realtà aumentata (ARCore): si scansiona una stanza toccando
+gli spigoli sullo schermo, oppure si crea una stanza manualmente senza usare
+l'AR. I rilievi possono essere modificati in un editor 2D ed esportati in vari
+formati.
+</p>
+
+<h2>Quali dati vengono trattati</h2>
+<p>
+Nessuno. PlanScanner non raccoglie, non registra su server esterni e non
+trasmette alcun dato personale, di utilizzo o di diagnostica. Nello specifico:
+</p>
+<ul>
+  <li><strong>Fotocamera:</strong> l'app richiede il permesso della fotocamera
+  esclusivamente per il tracciamento in realtà aumentata durante la scansione
+  (tramite ARCore). L'immagine della fotocamera viene elaborata in tempo
+  reale sul dispositivo, non viene salvata come foto o video e non lascia mai
+  il telefono.</li>
+  <li><strong>Rilievi e planimetrie:</strong> i rilievi che crei (misure,
+  stanze, muri, porte, finestre) sono salvati solo in locale, nella memoria
+  dell'app sul tuo dispositivo.</li>
+  <li><strong>Esportazioni (PNG, PDF, SVG, DXF, OBJ):</strong> quando esporti
+  un rilievo, il file viene generato localmente e messo a disposizione tramite
+  il normale menu di condivisione di Android. Sei tu a scegliere, in quel
+  momento, a chi o a quale app inviarlo (email, cloud personale, altra app,
+  ecc.): PlanScanner stesso non invia il file a nessuna destinazione propria.</li>
+  <li><strong>Segnalazioni di arresto anomalo (crash):</strong> se l'app si
+  chiude in modo imprevisto, viene generato un report tecnico salvato
+  localmente sul dispositivo. Questo report non viene inviato
+  automaticamente da nessuna parte: puoi scegliere tu, manualmente, se e come
+  condividerlo (ad esempio per chiedere assistenza).</li>
+  <li><strong>Account, login, pubblicità, acquisti:</strong> l'app non
+  richiede account o login, non contiene pubblicità e non offre acquisti
+  in-app. Non esiste quindi alcun dato di questo tipo da trattare.</li>
+</ul>
+
+<h2>Perché puoi verificarlo tu stesso</h2>
+<p>
+Questa non è solo una dichiarazione: è verificabile tecnicamente. PlanScanner
+dichiara nel proprio manifest Android <strong>un solo permesso</strong>,
+<code>android.permission.CAMERA</code>. Non è presente il permesso
+<code>android.permission.INTERNET</code> — nemmeno dopo l'unione automatica
+con i manifest delle librerie usate, incluso ARCore. Senza quel permesso, il
+sistema operativo Android impedisce fisicamente all'app qualsiasi accesso
+alla rete: PlanScanner non potrebbe inviare dati anche se lo volesse. Chiunque
+abbia dimestichezza con Android può verificarlo ispezionando il pacchetto
+dell'app pubblicato.
+</p>
+
+<h2>Condivisione dei dati con terzi</h2>
+<p>
+PlanScanner non condivide alcun dato con terzi, perché non raccoglie né
+trasmette dati. L'unica "condivisione" possibile è quella che avvii tu
+volontariamente tramite il menu di condivisione di Android quando esporti un
+file (vedi sopra): in quel caso è il sistema operativo, non l'app, a portare
+il file alla destinazione che scegli.
+</p>
+
+<h2>Conservazione e cancellazione dei dati</h2>
+<p>
+I rilievi, le impostazioni e i file esportati restano sul tuo dispositivo
+finché li mantieni tu. Puoi cancellarli in qualsiasi momento eliminando i
+singoli rilievi dall'app oppure disinstallando l'app: la disinstallazione
+rimuove definitivamente tutti i dati che PlanScanner aveva salvato in locale,
+perché non esiste alcuna copia su server esterni da cancellare.
+</p>
+
+<h2>Minori</h2>
+<p>
+PlanScanner non raccoglie dati di alcun utente, inclusi i minori, per i
+motivi tecnici spiegati sopra.
+</p>
+
+<h2>Modifiche a questa informativa</h2>
+<p>
+Eventuali modifiche future a questa informativa saranno pubblicate in questa
+stessa pagina, con l'aggiornamento della data in alto.
+</p>
+
+<h2>Contatti</h2>
+<p>
+Per domande su questa informativa privacy o sul funzionamento dell'app:
+<a href="mailto:espositomichele961@gmail.com">espositomichele961@gmail.com</a>.
+</p>
+
+<footer>PlanScanner — com.planscanner.app</footer>
+
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<!--
+  COPIA PUBBLICATA. Non modificare questo file direttamente.
+  L'originale vive accanto al codice che ne rende vero il contenuto:
+  Michele961/PlanScanner -> docs/privacy-en.html
+  Modifica li', poi ricopia qui: due copie che divergono significano
+  una policy pubblica che non descrive piu' l'app.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — PlanScanner</title>
+<style>
+  :root {
+    color-scheme: light dark;
+  }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+    color: #1a1a1a;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    font-size: 17px;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 24px 20px 60px;
+  }
+  h1 {
+    font-size: 1.5em;
+    margin-bottom: 0.2em;
+  }
+  h2 {
+    font-size: 1.15em;
+    margin-top: 2em;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 0.3em;
+  }
+  .updated {
+    color: #555;
+    font-size: 0.95em;
+    margin-bottom: 1.5em;
+  }
+  .box {
+    background: #f3f7f3;
+    border: 1px solid #cfe3cf;
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin: 1.2em 0;
+  }
+  a { color: #1a5c2a; }
+  code {
+    background: #f0f0f0;
+    padding: 1px 5px;
+    border-radius: 4px;
+    font-size: 0.92em;
+  }
+  ul { padding-left: 1.3em; }
+  li { margin-bottom: 0.4em; }
+  .lang-switch {
+    font-size: 0.95em;
+    margin-bottom: 1.5em;
+  }
+  footer {
+    margin-top: 3em;
+    font-size: 0.85em;
+    color: #777;
+  }
+  @media (prefers-color-scheme: dark) {
+    html, body { background: #121212; color: #e8e8e8; }
+    h2 { border-bottom-color: #333; }
+    .updated { color: #aaa; }
+    .box { background: #14251a; border-color: #2a4a2f; }
+    a { color: #6fce85; }
+    code { background: #262626; color: #e8e8e8; }
+    footer { color: #999; }
+  }
+</style>
+</head>
+<body>
+
+<p class="lang-switch"><a href="privacy.html">Versione italiana</a> · <a href="index.html">Index</a></p>
+
+<h1>PlanScanner Privacy Policy</h1>
+<p class="updated">Last updated: September 1, 2026</p>
+
+<div class="box">
+<strong>In short:</strong> PlanScanner does not collect, transmit, or share any personal data. Everything the app does stays exclusively on your device.
+</div>
+
+<h2>Data controller</h2>
+<p>
+The developer and data controller of the PlanScanner application (package
+identifier <code>com.planscanner.app</code>) is Michele Esposito. For any
+question about this policy or about the app, you can write to
+<a href="mailto:espositomichele961@gmail.com">espositomichele961@gmail.com</a>.
+</p>
+
+<h2>What PlanScanner is</h2>
+<p>
+PlanScanner is an Android app that lets you survey room layouts using
+augmented reality (ARCore): you scan a room by tapping its corners on
+screen, or you create a room manually without using AR at all. Surveys can
+be edited in a 2D editor and exported in several formats.
+</p>
+
+<h2>What data is processed</h2>
+<p>
+None. PlanScanner does not collect, does not log to any external server, and
+does not transmit any personal, usage, or diagnostic data. Specifically:
+</p>
+<ul>
+  <li><strong>Camera:</strong> the app requests camera permission solely for
+  augmented-reality tracking during a scan (via ARCore). The camera feed is
+  processed on-device in real time, is never saved as a photo or video, and
+  never leaves the phone.</li>
+  <li><strong>Surveys and floor plans:</strong> the surveys you create
+  (measurements, rooms, walls, doors, windows) are stored locally only,
+  inside the app's storage on your device.</li>
+  <li><strong>Exports (PNG, PDF, SVG, DXF, OBJ):</strong> when you export a
+  survey, the file is generated locally and made available through
+  Android's standard share menu. You choose, at that moment, where it goes
+  (email, your own cloud storage, another app, etc.): PlanScanner itself does
+  not send the file to any destination of its own.</li>
+  <li><strong>Crash reports:</strong> if the app closes unexpectedly, a
+  technical report is generated and saved locally on the device. This
+  report is never sent automatically anywhere: you can choose, manually,
+  whether and how to share it (for example, to ask for support).</li>
+  <li><strong>Accounts, logins, ads, purchases:</strong> the app requires no
+  account or login, contains no advertising, and offers no in-app purchases.
+  There is therefore no such data to process.</li>
+</ul>
+
+<h2>Why you can verify this yourself</h2>
+<p>
+This is not just a claim: it is technically verifiable. PlanScanner declares
+only <strong>one permission</strong> in its Android manifest,
+<code>android.permission.CAMERA</code>. The
+<code>android.permission.INTERNET</code> permission is not present — not even
+after the automatic merging of the manifests of the libraries it uses,
+including ARCore. Without that permission, the Android operating system
+physically prevents the app from accessing the network at all: PlanScanner
+could not send data even if it tried to. Anyone familiar with Android can
+verify this by inspecting the app's published package.
+</p>
+
+<h2>Sharing data with third parties</h2>
+<p>
+PlanScanner does not share any data with third parties, because it does not
+collect or transmit any data. The only "sharing" that can happen is the one
+you voluntarily start through Android's share menu when you export a file
+(see above): in that case it is the operating system, not the app, that
+delivers the file to the destination you pick.
+</p>
+
+<h2>Data retention and deletion</h2>
+<p>
+Surveys, settings, and exported files remain on your device for as long as
+you keep them. You can delete them at any time by removing individual
+surveys from the app or by uninstalling the app: uninstalling permanently
+removes everything PlanScanner had stored locally, since there is no copy on
+any external server to delete.
+</p>
+
+<h2>Children</h2>
+<p>
+PlanScanner does not collect data from any user, including children, for the
+technical reasons explained above.
+</p>
+
+<h2>Changes to this policy</h2>
+<p>
+Any future changes to this policy will be published on this same page, with
+the date at the top updated accordingly.
+</p>
+
+<h2>Contact</h2>
+<p>
+For questions about this privacy policy or about how the app works:
+<a href="mailto:espositomichele961@gmail.com">espositomichele961@gmail.com</a>.
+</p>
+
+<footer>PlanScanner — com.planscanner.app</footer>
+
+</body>
+</html>
