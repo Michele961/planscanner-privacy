@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<!--
+  COPIA PUBBLICATA. Non modificare questo file direttamente.
+  L'originale vive accanto al codice che ne rende vero il contenuto:
+  Michele961/PlanScanner -> docs/join.html
+  Modifica li', poi ricopia qui: due copie che divergono significano
+  una pagina pubblica che non descrive piu' l'app.
+-->
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PlanScanner — Entra nel test</title>
+<meta name="description" content="Diventa tester di PlanScanner: scansiona una stanza con la fotocamera e ottieni la planimetria quotata.">
+<style>
+  :root { color-scheme: light dark; }
+  html, body { margin: 0; padding: 0; background: #ffffff; color: #1a1a1a; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    font-size: 17px;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 40px 20px 60px;
+  }
+  h1 { font-size: 1.6em; margin: 0 0 .2em; }
+  h2 { font-size: 1.15em; margin: 2em 0 .6em; }
+  .lead { color: #555; margin-top: 0; }
+  a { color: #1a5c2a; font-weight: 600; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 1.5em 0; }
+  ol.steps > li {
+    counter-increment: s;
+    position: relative;
+    padding: 0 0 1.6em 3em;
+    border-left: 2px solid #e2e2e2;
+    margin-left: 1em;
+  }
+  ol.steps > li:last-child { border-left-color: transparent; padding-bottom: 0; }
+  ol.steps > li::before {
+    content: counter(s);
+    position: absolute; left: -1em; top: -2px;
+    width: 2em; height: 2em; border-radius: 50%;
+    background: #1a5c2a; color: #fff;
+    font-weight: 700; font-size: .8em;
+    display: flex; align-items: center; justify-content: center;
+  }
+  ol.steps b { display: block; }
+  ol.steps p { margin: .3em 0 .8em; color: #555; }
+
+  .btn {
+    display: inline-block;
+    background: #1a5c2a; color: #fff !important;
+    padding: .7em 1.3em; border-radius: 8px;
+    font-weight: 700; text-decoration: none !important;
+  }
+  .btn:hover { background: #164d24; }
+  .btn.secondary { background: transparent; color: #1a5c2a !important; box-shadow: inset 0 0 0 2px #1a5c2a; }
+  .btn.secondary:hover { background: rgba(26,92,42,.08); }
+
+  .note {
+    background: #f4f6f4; border-radius: 8px;
+    padding: 1em 1.2em; margin: 1.5em 0; font-size: .95em;
+  }
+  .note p:first-child { margin-top: 0; }
+  .note p:last-child { margin-bottom: 0; }
+
+  ul.plain { padding-left: 1.2em; }
+  ul.plain li { margin-bottom: .5em; }
+
+  .lang { font-size: .9em; margin-bottom: 1.5em; }
+  .lang button {
+    font: inherit; font-weight: 600;
+    background: none; border: 0; cursor: pointer;
+    color: #1a5c2a; padding: 0 .4em;
+  }
+  .lang button[aria-current="true"] { text-decoration: underline; color: inherit; cursor: default; }
+
+  footer { margin-top: 3em; padding-top: 1.5em; border-top: 1px solid #e2e2e2; font-size: .85em; color: #777; }
+
+  @media (prefers-color-scheme: dark) {
+    html, body { background: #121212; color: #e8e8e8; }
+    .lead, ol.steps p { color: #aaa; }
+    a, .lang button { color: #6fce85; }
+    ol.steps > li { border-left-color: #333; }
+    ol.steps > li::before { background: #6fce85; color: #10240f; }
+    .btn { background: #6fce85; color: #10240f !important; }
+    .btn:hover { background: #8adb9b; }
+    .btn.secondary { background: transparent; color: #6fce85 !important; box-shadow: inset 0 0 0 2px #6fce85; }
+    .btn.secondary:hover { background: rgba(111,206,133,.12); }
+    .note { background: #1c1f1c; }
+    footer { color: #999; border-top-color: #333; }
+  }
+</style>
+</head>
+<body>
+
+<p class="lang">
+  <button type="button" data-lang="it" aria-current="true">Italiano</button>·<button type="button" data-lang="en">English</button>
+</p>
+
+<!-- ============================ ITALIANO ============================ -->
+<section id="it">
+
+<h1>Entra nel test di PlanScanner</h1>
+<p class="lead">Misura una stanza con la fotocamera del telefono e ottieni la
+planimetria quotata, da esportare in PDF, DXF, SVG o PNG. Gratis, senza
+pubblicita', senza account.</p>
+
+<p>PlanScanner e' in fase di test chiuso su Google Play: per poterlo installare
+devi prima entrare nel gruppo tester. Ci vogliono due minuti.</p>
+
+<ol class="steps">
+  <li>
+    <b>Entra nel gruppo tester</b>
+    <p>Serve un account Google — lo stesso che usi sul telefono Android.</p>
+    <p><a class="btn" data-href="group" href="#">Entra nel gruppo</a></p>
+  </li>
+  <li>
+    <b>Diventa tester su Google Play</b>
+    <p>Apri questo link e tocca <b>&laquo;Diventa un tester&raquo;</b>. Se ti
+    dice che non hai accesso, aspetta un minuto dopo il passo 1 e ricarica.</p>
+    <p><a class="btn" href="https://play.google.com/apps/testing/com.planscanner.app">Diventa tester</a></p>
+  </li>
+  <li>
+    <b>Installa l'app</b>
+    <p>Dalla stessa pagina segui il link al Play Store e installa PlanScanner.
+    Importante: usa <b>lo stesso account Google</b> con cui sei entrato nel
+    gruppo, altrimenti il Play Store ti dira' che l'app non e' disponibile.</p>
+    <p><a class="btn secondary" href="https://play.google.com/store/apps/details?id=com.planscanner.app">Apri su Google Play</a></p>
+  </li>
+</ol>
+
+<h2>Cosa ti chiedo</h2>
+<ul class="plain">
+  <li><b>Resta nel test per 14 giorni.</b> Google conta i tester attivi ogni
+  giorno: se qualcuno esce prima, il conteggio riparte da zero e l'app non
+  viene pubblicata.</li>
+  <li><b>Apri l'app 3-4 volte</b> in quelle due settimane. Non serve di piu':
+  scansionare una stanza richiede meno di un minuto.</li>
+  <li><b>Dimmi cosa non va.</b> Una riga basta — soprattutto se le misure ti
+  sembrano sbagliate o l'app si chiude da sola.</li>
+</ul>
+<p><a class="btn secondary" data-href="form" href="#">Lascia un feedback</a></p>
+
+<h2>Ti serve</h2>
+<ul class="plain">
+  <li>Un telefono <b>Android 7.0 o successivo</b>.</li>
+  <li>Un dispositivo compatibile con <b>ARCore</b> per la scansione in realta'
+  aumentata — <a href="https://developers.google.com/ar/devices">qui l'elenco
+  ufficiale</a>. Se il tuo non c'e', l'app funziona comunque: puoi creare una
+  stanza inserendo le misure a mano e usare l'editor e l'export.</li>
+  <li>Un account Google (quello del telefono va benissimo).</li>
+</ul>
+
+<div class="note">
+  <p><b>Privacy, in breve: l'app non puo' inviare nulla a nessuno.</b></p>
+  <p>PlanScanner non dichiara il permesso di rete di Android, quindi non ha
+  proprio la possibilita' tecnica di contattare un server. I rilievi restano
+  sul tuo telefono, la fotocamera serve solo al tracciamento durante la
+  scansione e le immagini non vengono ne' salvate ne' trasmesse. Nessun
+  account, nessuna pubblicita', nessun tracciamento.</p>
+  <p><a href="privacy.html">Informativa completa</a></p>
+</div>
+
+<h2>Come esco dal test</h2>
+<p>Quando il test e' finito puoi uscire dalla stessa pagina con cui sei
+entrato (&laquo;Esci dal programma&raquo;) e disinstallare l'app. Ti chiedo
+solo di non farlo prima della fine dei 14 giorni.</p>
+
+<h2>Cosa fa, in due righe</h2>
+<p>Inquadri gli angoli della stanza e li tocchi sullo schermo: PlanScanner
+costruisce il perimetro con le misure di ogni lato. C'e' un righello AR per
+una singola distanza, un editor 2D dove correggi i vertici e digiti le quote
+esatte, la gestione di piu' stanze in una sola planimetria, e l'export in PNG,
+PDF in scala (1:50 / 1:100 con cartiglio), SVG e DXF R12 per i CAD.</p>
+
+</section>
+
+<!-- ============================= ENGLISH ============================= -->
+<section id="en" hidden>
+
+<h1>Join the PlanScanner test</h1>
+<p class="lead">Measure a room with your phone's camera and get a dimensioned
+floor plan you can export to PDF, DXF, SVG or PNG. Free, no ads, no account.</p>
+
+<p>PlanScanner is in closed testing on Google Play, so you need to join the
+tester group before you can install it. It takes two minutes.</p>
+
+<ol class="steps">
+  <li>
+    <b>Join the tester group</b>
+    <p>You'll need a Google account — the same one you use on your Android phone.</p>
+    <p><a class="btn" data-href="group" href="#">Join the group</a></p>
+  </li>
+  <li>
+    <b>Become a tester on Google Play</b>
+    <p>Open this link and tap <b>&ldquo;Become a tester&rdquo;</b>. If it says
+    you don't have access, wait a minute after step 1 and reload.</p>
+    <p><a class="btn" href="https://play.google.com/apps/testing/com.planscanner.app">Become a tester</a></p>
+  </li>
+  <li>
+    <b>Install the app</b>
+    <p>Follow the Play Store link on that same page and install PlanScanner.
+    Important: use <b>the same Google account</b> you joined the group with, or
+    the Play Store will tell you the app isn't available.</p>
+    <p><a class="btn secondary" href="https://play.google.com/store/apps/details?id=com.planscanner.app">Open on Google Play</a></p>
+  </li>
+</ol>
+
+<h2>What I'm asking</h2>
+<ul class="plain">
+  <li><b>Stay in the test for 14 days.</b> Google counts opted-in testers every
+  day: if people drop out, the counter resets and the app can't be published.</li>
+  <li><b>Open the app 3-4 times</b> over those two weeks. That's it — scanning a
+  room takes under a minute.</li>
+  <li><b>Tell me what's broken.</b> One line is enough, especially if the
+  measurements look wrong or the app crashes.</li>
+</ul>
+<p><a class="btn secondary" data-href="form" href="#">Leave feedback</a></p>
+
+<h2>What you need</h2>
+<ul class="plain">
+  <li>A phone running <b>Android 7.0 or later</b>.</li>
+  <li>An <b>ARCore-supported device</b> for AR scanning —
+  <a href="https://developers.google.com/ar/devices">official list here</a>. If
+  yours isn't supported the app still works: you can create a room by typing
+  measurements by hand and use the editor and export.</li>
+  <li>A Google account (the one on your phone is fine).</li>
+</ul>
+
+<div class="note">
+  <p><b>Privacy, in short: the app cannot send anything anywhere.</b></p>
+  <p>PlanScanner doesn't declare Android's INTERNET permission, so it has no
+  technical way to reach a server. Your plans stay on your phone, the camera is
+  only used for AR tracking while scanning, and no images are stored or
+  transmitted. No account, no ads, no tracking.</p>
+  <p><a href="privacy-en.html">Full privacy policy</a></p>
+</div>
+
+<h2>Leaving the test</h2>
+<p>When the test is over you can leave from the same page you joined on
+(&ldquo;Leave the program&rdquo;) and uninstall the app. I'd just ask you not
+to do it before the 14 days are up.</p>
+
+<h2>What it does, briefly</h2>
+<p>You point the camera at the room's corners and tap them: PlanScanner builds
+the perimeter with live dimensions on every wall. There's an AR ruler for a
+single distance, a 2D editor where you drag vertices and type exact
+measurements, multi-room plans, and export to PNG, scaled PDF (1:50 / 1:100
+with a title block), SVG and DXF R12 for CAD.</p>
+
+</section>
+
+<footer>PlanScanner · <a href="index.html">Documenti / Documents</a></footer>
+
+<script>
+  // ---- DA COMPILARE PRIMA DI PUBBLICARE -------------------------------
+  // Indirizzo del Google Group dei tester e modulo di feedback.
+  var GROUP_URL = "https://groups.google.com/g/planscanner-testers";
+  var FORM_URL  = "https://forms.gle/6CZo8C6x2WFaKs3r7";  // vuoto = pulsanti nascosti
+  // ---------------------------------------------------------------------
+
+  document.querySelectorAll('[data-href="group"]').forEach(function (a) {
+    a.href = GROUP_URL;
+  });
+  document.querySelectorAll('[data-href="form"]').forEach(function (a) {
+    if (FORM_URL) { a.href = FORM_URL; }
+    // Senza modulo il pulsante porterebbe a "#": meglio toglierlo del tutto
+    // che lasciare un link che non fa niente.
+    else { a.parentNode.remove(); }
+  });
+
+  // La pagina gira anche su Reddit e nei gruppi internazionali: se il
+  // browser non e' italiano parte direttamente in inglese.
+  var it = document.getElementById('it');
+  var en = document.getElementById('en');
+  function show(lang) {
+    it.hidden = (lang !== 'it');
+    en.hidden = (lang !== 'en');
+    document.querySelectorAll('.lang button').forEach(function (b) {
+      b.setAttribute('aria-current', String(b.dataset.lang === lang));
+    });
+    document.documentElement.lang = lang;
+  }
+  document.querySelectorAll('.lang button').forEach(function (b) {
+    b.addEventListener('click', function () { show(b.dataset.lang); });
+  });
+  show((navigator.language || 'it').toLowerCase().startsWith('it') ? 'it' : 'en');
+</script>
+
+</body>
+</html>
