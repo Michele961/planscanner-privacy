@@ -1,13 +1,19 @@
-# Informativa sulla privacy di PlanScanner
+# Pagine pubbliche di PlanScanner
 
-Questo repository esiste per un solo motivo: **servire pubblicamente
-l'informativa sulla privacy** dell'app Android PlanScanner
-(`com.planscanner.app`) tramite GitHub Pages, perche' il Play Store esige un
-URL raggiungibile e lo ricontrolla per tutto il tempo in cui l'app resta
-pubblicata.
+Questo repository serve tramite GitHub Pages i documenti dell'app Android
+PlanScanner (`com.planscanner.app`) che devono essere pubblicamente
+raggiungibili.
+
+Nato per **l'informativa sulla privacy**, che il Play Store esige a un URL
+raggiungibile e ricontrolla per tutto il tempo in cui l'app resta pubblicata.
+Ora ospita anche la **pagina di arruolamento dei tester**, che durante il test
+chiuso e' il link da diffondere: da sola l'app non e' installabile, e il link
+di opt-in di Play mostra un errore a chi non e' ancora nel gruppo tester.
 
 Pagine pubblicate:
 
+- <https://michele961.github.io/planscanner-privacy/> — indice
+- <https://michele961.github.io/planscanner-privacy/join.html> — entra nel test (IT/EN)
 - <https://michele961.github.io/planscanner-privacy/privacy.html> (italiano)
 - <https://michele961.github.io/planscanner-privacy/privacy-en.html> (inglese)
 
