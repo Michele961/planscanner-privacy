@@ -1,0 +1,38 @@
+# robots.txt di PlanScanner.
+#
+# LIMITE: il sito e' un "sito di progetto" GitHub Pages, servito sotto
+# /planscanner-privacy/ e non alla radice del dominio. I crawler leggono
+# SOLO https://michele961.github.io/robots.txt (radice, che non controlliamo),
+# quindi questo file qui NON viene letto. Lo stesso vale per /llms.txt.
+# La sitemap va inviata a mano in Google Search Console e Bing Webmaster Tools.
+# Con un dominio personalizzato sulla radice, entrambi i file funzionerebbero.
+# Vedi docs/README-sito.md.
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://michele961.github.io/planscanner-privacy/sitemap.xml

@@ -12,7 +12,8 @@ di opt-in di Play mostra un errore a chi non e' ancora nel gruppo tester.
 
 Pagine pubblicate:
 
-- <https://michele961.github.io/planscanner-privacy/> — indice
+- <https://michele961.github.io/planscanner-privacy/> — sito dell'app in inglese
+  (anche `it/`, `es/`, `de/`, `fr/`, `pt-br/`), con `sitemap.xml`, `llms.txt`, `llms-full.txt`
 - <https://michele961.github.io/planscanner-privacy/join.html> — entra nel test (IT/EN)
 - <https://michele961.github.io/planscanner-privacy/privacy.html> (italiano)
 - <https://michele961.github.io/planscanner-privacy/privacy-en.html> (inglese)

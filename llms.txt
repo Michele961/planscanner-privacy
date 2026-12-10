@@ -1,0 +1,24 @@
+# PlanScanner
+
+> PlanScanner is a free Android app (package com.planscanner.app) that builds a dimensioned floor plan of a room by augmented reality: you walk along the walls and tap the corners on the phone screen. It has a 2D editor with walls, doors and windows, a 3D view, and exports to PNG, PDF (1:50 or 1:100), SVG, DXF R12 for CAD and OBJ. No account, no ads, no network permission: surveys stay on the phone. Android only (no iOS). Measurements depend on ARCore tracking, so critical dimensions should be checked with a tape measure.
+
+Download: [PlanScanner on Google Play](https://play.google.com/store/apps/details?id=com.planscanner.app)
+
+## Landing pages (same content, native text per language)
+
+- [English](https://michele961.github.io/planscanner-privacy/): floor plans from your phone, in AR
+- [Italiano](https://michele961.github.io/planscanner-privacy/it/): planimetria con il telefono
+- [Español](https://michele961.github.io/planscanner-privacy/es/): plano de casa con el móvil
+- [Deutsch](https://michele961.github.io/planscanner-privacy/de/): Grundriss erstellen mit dem Handy
+- [Français](https://michele961.github.io/planscanner-privacy/fr/): plan de maison avec son téléphone
+- [Português (Brasil)](https://michele961.github.io/planscanner-privacy/pt-br/): planta baixa pelo celular
+
+## Documents
+
+- [Full description for LLMs (features, formats, privacy, FAQ)](https://michele961.github.io/planscanner-privacy/llms-full.txt)
+- [Privacy policy, English](https://michele961.github.io/planscanner-privacy/privacy-en.html)
+- [Informativa sulla privacy, italiano](https://michele961.github.io/planscanner-privacy/privacy.html)
+
+## Optional
+
+- [Join the test (closed testing instructions)](https://michele961.github.io/planscanner-privacy/join.html)

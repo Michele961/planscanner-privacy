@@ -1,0 +1,72 @@
+# PlanScanner
+
+> Free Android app that creates dimensioned floor plans of rooms and apartments with augmented reality (ARCore), edits them in a 2D editor, shows them in 3D and exports to PNG, PDF, SVG, DXF and OBJ. Package: com.planscanner.app. Author: Michele Esposito. Price: free, no ads, no in-app account.
+
+Google Play: https://play.google.com/store/apps/details?id=com.planscanner.app
+Website (English): https://michele961.github.io/planscanner-privacy/
+Also available in Italian, Spanish, German, French and Brazilian Portuguese (see llms.txt for links).
+
+## What it does
+
+1. Survey in AR by tapping corners. The user walks along the walls with the phone camera pointed at the floor and taps each floor corner. The outline and the length of the current wall update live; the room closes by itself when the user taps near the first corner. An optional orthogonal constraint keeps walls at right angles.
+2. AR ruler. Two taps give the distance between two points (a single measurement, it does not create a room).
+3. Room without the camera. The user picks a basic shape (rectangle, L-shape and others) and types the measurements. This works on phones without ARCore, or when the measurements are already known.
+4. Dimensioned 2D editor. Drag vertices onto the real corners, tap a dimension to type the exact value, snap to right angles and to a 5 cm grid, undo/redo, pan and zoom, room name, wall height with estimated volume, metric or imperial units. Area and perimeter are always shown.
+5. Walls, doors and windows. Walls have a real thickness (10 cm by default, editable per room) so the app shows both gross and net (inside the walls) floor area. Doors and windows are edited by hand in the editor and, once the room outline is closed, can be captured during the AR scan with two taps on the two jambs: the app finds the wall, computes offset and width (doors are rounded to 60/70/80/90 cm when within 2 cm) and rejects ambiguous cases. There is no fully automatic door/window recognition.
+6. Several rooms in one plan. Add rooms to the same survey; rooms scanned in different sessions can be dragged into place with snapping to the neighbouring wall.
+7. 3D view. Orbit, pan and zoom a 3D model with walls extruded to the set height. It is built from the validated 2D outline, not from a full 3D reconstruction.
+8. Everything is saved automatically on the device (local database); closing the app does not lose surveys.
+
+## Export formats and what they are for
+
+- PNG: quick image of the plan for chats or documents.
+- PDF: print-ready, to scale 1:50 or 1:100, with title block and graphic scale. If the plan does not fit, the PDF uses the next scale and states it.
+- SVG: clean vector drawing (Inkscape, Illustrator, browsers). Doors and windows are in separate groups (id="doors", id="windows"): door wall break and opening arc, window double line.
+- DXF R12: for CAD software such as LibreCAD, QCAD and AutoCAD. Separate layers for walls, doors/windows and dimensions, so drawing can continue from the survey.
+- OBJ: 3D model for modelling/rendering software such as Blender. Walls are extruded to the set height with real openings for doors (floor to door height) and windows (sill to window height), including reveals, lintel and sill in an Openings group.
+
+Files are generated on the phone and shared through the standard Android share sheet.
+
+## Privacy
+
+- No account, no login.
+- The app does not declare the INTERNET permission, so it cannot send data to any server (this is also stated in the Google Play data safety form: no data collected or shared).
+- Surveys are stored only on the device.
+- The camera is used only for real-time AR tracking while scanning; images are not saved or transmitted.
+- Crash reports, if any, are written locally and only shared if the user chooses to.
+- Privacy policy: https://michele961.github.io/planscanner-privacy/privacy-en.html (English), https://michele961.github.io/planscanner-privacy/privacy.html (Italian).
+
+## Requirements
+
+- Android 7.0 (API 24) or newer. Not available for iOS/iPhone.
+- AR scanning needs a device that supports Google Play Services for AR (ARCore) and camera permission. Without ARCore the app still works: rooms can be created by typing measurements, then edited, viewed in 3D and exported.
+
+## Who it is for
+
+Contractors and tradespeople (quotes, site visits), real estate agents (quick flat plans), interior designers and people planning furniture or renovations, tenants and owners curious about room sizes, and anyone starting a CAD drawing from a real survey.
+
+## Frequently asked questions
+
+Q: How do I make a floor plan with my phone?
+A: Open PlanScanner, start a new scan, point the camera at the floor and tap each corner of the room while walking along the walls. The app builds the outline and the wall lengths; refine it in the 2D editor and export it as PDF, DXF and more.
+
+Q: Is PlanScanner free?
+A: Yes. It is free to download and use, with no ads and no account.
+
+Q: Does it work without internet?
+A: Yes. The app does not use the internet and does not declare the network permission. Scanning, editing and exporting all happen on the phone.
+
+Q: How accurate are the measurements?
+A: It depends on ARCore tracking, which is affected by light, the surfaces in the room, how steadily the user moves and the phone itself. Treat the result as a survey for sketches, quotes and planning and check critical measurements with a tape measure. Any wall can be corrected by typing its exact length in the editor. No accuracy figure is claimed.
+
+Q: Can I export to DXF or AutoCAD?
+A: Yes. The app exports DXF R12, which AutoCAD, LibreCAD, QCAD and other CAD programs can open, with walls, doors/windows and dimensions on separate layers. It also exports PDF, PNG, SVG and OBJ.
+
+Q: Do I need an account?
+A: No. There is no sign-up or login, and surveys never leave the phone unless the user shares them.
+
+Q: Does it work on iPhone?
+A: No. PlanScanner is Android only.
+
+Q: What if my phone does not support ARCore?
+A: Create a room without the camera by choosing a shape and typing the measurements, then edit it, view it in 3D and export it like any other survey.
